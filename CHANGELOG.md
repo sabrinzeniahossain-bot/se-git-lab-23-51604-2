@@ -1,12 +1,6 @@
-\# Changelog
+\## T-01
 
+\-Added member login user story
 
-
-\## Version 1.0
-
-\- Created the project repository.
-
-\- Initialized Git.
-
-\- Added project documentation.
+\-Updated project features
 
