@@ -4,3 +4,7 @@
 
 \-Updated project features
 
+T-01:
+
+\- Added registration and login feature documentation.
+
